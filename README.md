@@ -1,40 +1,41 @@
-Password-Door-Lock-System
+Password Door Lock System
+
 Overview
 
-The IoT Password Door Lock System is a smart security solution designed to provide secure access control using password authentication. The system allows authorized users to unlock the door by entering a valid password while preventing unauthorized access.
+The Password Door Lock System is an embedded security project developed using Arduino. The system grants access only when the correct password is entered through the keypad. Upon successful authentication, a DC motor unlocks the door, while incorrect passwords result in access denial. An LCD display provides real-time user feedback.
 
 Features
 
 - Password-Based Authentication
 - Secure Access Control
-- Smart Door Lock Mechanism
+- DC Motor-Based Door Unlocking
 - Unauthorized Access Prevention
-- IoT-Based Security System
-- Real-Time Operation
+- LCD Status Display
+- Real-Time User Feedback
 
 Technology Stack
 
-- Arduino C++
-- IoT Technology
+- Arduino Uno
+- Arduino IDE
+- Embedded C / Arduino C++
 - Keypad Module
-- Servo Motor 
-- Electronic Lock
-- Sensors and Electronic Components
+- LCD Display
+- DC Motor
 
 Components Used
 
-- Arduino Uno 
-- Keypad Module
-- Servo Motor 
-- Electronic Lock
-- LCD Display
+- Arduino Uno
+- 4x4 Keypad
+- 16x2 LCD Display
+- DC Motor
+- Motor Driver Module
 - Power Supply
 - Connecting Wires
 
 Project Structure
 
 ```text
-IoT-Password-Door-Lock-System/
+Password-Door-Lock-System/
 ├── Source_Code/
 ├── Documentation/
 ├── Circuit_Diagrams/
@@ -44,9 +45,9 @@ IoT-Password-Door-Lock-System/
 
 Working Principle
 
-1. The user enters a password through the keypad.
-2. The system verifies the entered password.
-3. If the password is correct, the door lock mechanism is activated.
+1. The user enters a password using the keypad.
+2. The entered password is verified by the Arduino.
+3. If the password is correct, the DC motor activates and unlocks the door.
 4. If the password is incorrect, access is denied.
-5. The system continues monitoring for further access attempts.
+5. The LCD display shows the current system status and authentication results.
 
